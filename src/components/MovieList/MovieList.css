@@ -1,0 +1,10 @@
+.movie-list{
+    gap: 10px;
+    justify-content: flex-start;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-content: flex-start;
+    padding: 18px 10px 15px 247px;
+}

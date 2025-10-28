@@ -1,0 +1,74 @@
+/* === Footer Section === */
+.footer {
+  background: linear-gradient(to right, #a51458, #828353);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  margin-top: auto;
+  z-index: 0; /* ✅ lower than navbar/dropdown */
+  
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.footer-columns div {
+  text-align: left;
+}
+
+.footer-columns h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid white;
+  padding-bottom: 4px;
+}
+
+.footer-columns ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-columns li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.footer-social a {
+  font-size: 16px;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-social a:hover {
+  transform: scale(1.1);
+  color: lightgray;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}

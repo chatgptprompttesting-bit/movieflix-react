@@ -1,0 +1,136 @@
+/* === Base Styles === */
+.navbar {
+    display: flex; /* Enables flexbox layout for alignment */
+    align-items: center; /* Vertically centers items (logo and links) */
+    justify-content: space-between; /* Puts space between the logo and links */
+    flex-wrap: wrap; /* Allows items to wrap onto a new line if screen is too small */
+    padding: 8px 30px; /* Space inside the navbar */
+    /* Background with a multi-color gradient */
+    background: linear-gradient(to right, #50C9CE, blue, orangered); 
+    color: white; /* Default text color */
+    border-radius: 4px; /* Slightly rounded corners for the navbar */
+}
+
+.navbar-logo img {
+    height: 40px; /* Logo image size */
+    border-radius: 50px; /* Makes the logo circular */
+    border: 2px solid goldenrod; /* Decorative border around the logo */
+}
+
+.nav-links {
+    list-style: none; /* Removes bullet points from the list */
+    display: flex; /* Displays links horizontally */
+    gap: 20px; /* Space between the main navigation links */
+    margin: 0; /* Resets default margin */
+    padding: 0; /* Resets default padding */
+}
+
+.nav-links li a {
+    color: white; /* Link text color */
+    text-decoration: none; /* Removes underline from links */
+    font-size: 16px; /* Font size of links */
+    padding: 6px 12px; /* Inner spacing around link text */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover effects */
+}
+
+.nav-links li ul {
+    list-style: none; /* Ensures any nested list (like a dropdown) has no bullets */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a:hover {
+    border-radius: 4px; /* Rounded corners on hover */
+    color: black; /* Text turns black on hover */
+    background-color: white; /* Background turns white on hover */
+}
+
+/* --- Dropdown --- */
+
+/* === Dropdown === */
+.dropdown {
+    position: relative; /* Establishes a positioning context for the dropdown content */
+}
+
+/* Styles to make the dropdown-toggle (a button/link) look like a standard navigation link */
+.dropdown-toggle {
+    padding: 0px 12px; /* Padding to visually match other links (0px top/bottom from parent li) */
+    
+    /* Overrides for button defaults: */
+    color: white; 
+    font-size: 16px; 
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    line-height: inherit;
+    font-family: inherit;
+    margin: 0;
+    appearance: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Apply the same hover effect as standard navigation links */
+.dropdown-toggle:hover {
+    border-radius: 4px;
+    color: black;
+    background-color: white;
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute; /* Positions content relative to its parent (.dropdown) */
+    background: linear-gradient(#50C9CE, #2191FB); /* Gradient background for the dropdown box */
+    backdrop-filter: blur(8px); /* Optional: Adds a blur effect behind the content */
+    padding: 8px; /* Inner spacing in the dropdown box */
+    border-radius: 8px; /* Rounded corners for the dropdown box */
+    z-index: 100; /* Ensures the dropdown is displayed above other content */
+}
+
+.dropdown-content a {
+    text-decoration: none;
+    display: block; /* Makes each link take up the full width */
+    padding: 6px 10px;
+}
+
+/* When the parent (.dropdown) is hovered, show the content */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* --- Responsive Styles --- */
+
+/* === Responsive Styles === */
+@media (max-width: 768px) { /* Styles applied on screens up to 768px wide (mobile/tablet) */
+    .navbar {
+        flex-direction: column; /* Stacks items vertically */
+        align-items: flex-start; /* Aligns items to the left */
+        padding: 12px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column; /* Stacks links vertically */
+        width: 100%; /* Links take up full width */
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .nav-links li a {
+        padding: 10px 0; /* Adjust padding for vertical stacking */
+        width: 100%;
+        display: block; /* Ensures link takes full width for easy clicking */
+    }
+    
+    .dropdown-toggle {
+        width: 100%;
+        text-align: left; /* Aligns dropdown text to the left */
+        padding: 10px 0;
+        display: block;
+    }
+
+    .dropdown-content {
+        position: static; /* Dropdown now flows *with* the content, not absolutely positioned */
+        background: linear-gradient(#E8D7F1, #2191FB); /* Different background color on mobile */
+        backdrop-filter: none; /* Removes blur for better performance/clarity on mobile */
+        border-radius: 0;
+    }
+}

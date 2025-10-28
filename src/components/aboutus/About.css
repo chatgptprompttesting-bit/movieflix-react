@@ -1,0 +1,77 @@
+/* === About Section (styled like Footer) === */
+.about-container {
+  background: linear-gradient(to right, #12a942, #16e1f0); /* gradient like footer */
+  color: white; /* footer-like text color */
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif; /* footer font */
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+.about-text {
+  font-size: 22px;
+  max-width: 500px;
+  margin: 20px;
+}
+
+.about-image img {
+  width: auto;
+  height: 201px;
+  border-radius: 30px;
+  box-shadow: 0 0 20px #00fffb, 0 0 40px darkmagenta;
+  margin: 20px;
+  transition: transform 0.2s ease; /* like footer hover effect */
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Optional: About "columns" like footer */
+.about-columns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.about-columns div {
+  text-align: left;
+}
+
+.about-columns h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid white;
+  padding-bottom: 4px;
+}
+
+.about-columns ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-columns li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+  .about-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

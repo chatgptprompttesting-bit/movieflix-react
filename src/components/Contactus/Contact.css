@@ -1,0 +1,104 @@
+/* --- Base Container Styles (Keeping your existing layout structure) --- */
+
+.contact-container {
+    display: flex; /* Arranges the image and content side-by-side */
+    max-width: 888px;
+    margin: 29px 281px 77px; /* Centers the container */
+    padding: 20px;
+    background: linear-gradient(to right, #c5089c, lightgreen, rgb(150, 42, 3)); 
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(35, 4, 145, 0.1);
+    overflow: hidden; /* Contains the image and content */
+}
+
+.contact-image,
+.contact-content {
+    flex: 1; /* Both take up equal space */
+    padding: 20px;
+}
+
+.contact-image img {
+    width: 100%;
+    height: auto;
+    object-fit: fill;
+    border-radius: 20px;
+
+}
+
+.contact-content h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-intro {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* --- Form Styles --- */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between form groups */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    width: 100%; /* Ensures inputs take full width of the column */
+    box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #007bff; /* Highlight on focus */
+    outline: none; /* Removes default browser outline */
+}
+
+/* --- Submit Button Style --- */
+
+.submit-button {
+    background-color: #007bff; /* Primary color for the button */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+/* --- Responsive Layout for Mobile --- */
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; /* Stack image and form vertically on small screens */
+        margin: 20px;
+    }
+
+    .contact-image {
+        padding: 0 0 20px 0; /* Add space below the image */
+    }
+}

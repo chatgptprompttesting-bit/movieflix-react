@@ -1,0 +1,95 @@
+/* SearchControls.css - UPDATED */
+
+/* === Search Bar Container & Input === */
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    position: relative; /* relative parent for absolute dropdown */
+}
+
+.search-box input {
+    padding: 14px 20px;
+    font-size: 1.1rem;
+    width: 567px;
+    max-width: 90%;
+    height: 50px;
+    border-radius: 25px;
+    border: 2px solid #ccc;
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+    border-color: #ff4b2b;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Search Button (No change - high contrast is fine) */
+.search-btn {
+    padding: 14px 25px;
+    font-size: 1.1rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    /* Added opacity transition for smooth change */
+    transition: transform 0.2s ease, box-shadow 0.3s ease, opacity 0.3s ease; 
+    
+    /* Enabled Look */
+ background: linear-gradient(90deg, #b700ff, #ff3300);    
+ color: white; 
+    margin: 10px;
+    box-shadow: 0 12px 10px rgba(16, 12, 223, 0.2);
+    opacity: 1; /* Default to fully opaque (enabled) */
+}
+
+/* --- Disabled Look (User hasn't typed anything) --- */
+.search-btn:disabled {
+    /* Main visual change: dim the button */
+    opacity: 0.5; 
+    
+    /* Prevents the 'hover' effect from showing when disabled */
+    cursor: pointer;
+    /* Makes it look flatter and more inactive */
+    box-shadow: none; 
+}
+
+/* --- Hover Look (Only applies when NOT disabled) --- */
+.search-btn:hover {
+    background: linear-gradient(180deg, #c5053f, #00ff40);
+    transform: scale(1.05);
+}
+
+/* Clear Button (Modifier Class) */
+.clear-btn{
+  padding: 14px 25px;
+    font-size: 1.1rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 12px 10px rgba(16, 12, 223, 0.2);
+    /* Kept the original gradient for style, but switched text color */
+    background: linear-gradient(90deg, #fbff00, #c70c63);
+    /* 👇 FIX: Change text color to black for high contrast against the bright background */
+    color: black; 
+    
+    /* 👇 OPTION: If you prefer a more subtle button, use a solid color: 
+       background: #ccc; 
+       color: #333; */
+}
+
+.clear-btn:hover {
+    background: linear-gradient(90deg, #05be62, #ff3300);
+    /* 👇 Ensure text remains visible on hover */
+    color: white; 
+    transform: scale(1.05);
+}
+
